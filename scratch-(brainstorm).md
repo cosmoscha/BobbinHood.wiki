@@ -3,7 +3,9 @@ your MVP list is
 * Dashboard + Portfolio
 * Asset/Stock Detail
 * Watchlist
+* login/logout/signup/demo, all that jazz. I think I did that in db authenticate idk, its been a long break dude
 * (time permitting) search feature
+
 
 database setup-
 
