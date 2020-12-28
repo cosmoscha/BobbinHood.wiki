@@ -30,10 +30,10 @@ asset/stock detail will be an individual table that contains information such as
 in summary, the tables you need to create are
 
 -Dashboard/portfolio (joins the stock and user table)
-asset/stock table, linked to dashboard, watchlist
-user table
-watchlist table
-balance table (how much money you have in what including cash, will link to the dashboard but my instinct says it might be better to keep separate)
+* asset/stock table, linked to dashboard, watchlist
+* user table
+* watchlist table
+* balance table (how much money you have in what including cash, will link to the dashboard but my instinct says it might be better to keep separate)
 
 
 
