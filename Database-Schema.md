@@ -1,6 +1,6 @@
 database schema
 
-![actual database](https://user-images.githubusercontent.com/67036337/103298398-4089ed80-49c8-11eb-8253-ecaf7ea1d348.png)
+
 
 #assets
 
@@ -22,6 +22,31 @@ database schema
 
 #users
 
+| Name     | DataType   | Details          |
+|----------|------------|------------------|
+| id       | int        | not null,PK      |
+| investor | string     | not null         |
+| password | bytea      | not null         |
+| email    | string(50) | not null, unique |
+
+#financials
+
+| Name       | DataType   | Details      |
+|------------|------------|--------------|
+| id         | int        | not null, PK |
+| costBasis  | int        | not null     |
+| profit     | int        | not null     |
+| percentage | percentage | not null     |
+
+#portfolio
+
+| Name         | DataType | Details      |
+|--------------|----------|--------------|
+| id           | int      | not null, PK |
+| assetId      | int      | not null, FK |
+| userId       | int      | not null, FK |
+| watchlistId  | int      | not null, FK |
+| financialsId | int      | not null, FK |
 
 
 
