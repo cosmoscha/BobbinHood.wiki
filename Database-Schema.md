@@ -1,6 +1,6 @@
 database schema
 
-
+![DATABASE SETUP](https://user-images.githubusercontent.com/67036337/103301182-c741c900-49ce-11eb-8d96-dfd2169072d5.png)
 
 #assets
 
