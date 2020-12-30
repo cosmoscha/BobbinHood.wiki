@@ -7,10 +7,12 @@ database schema
 
 | Name      | DataType | Details      |
 |-----------|----------|--------------|
+| 'name'    | string(50)   | not null, unique     |
 | 'id'        | int      | not null, PK |
 | 'price'     | int      | not null     |
 | 'marketCap' | int      | not null     |
 | 'rating'    | string(5)   | not null     |
+
 
 - Sequelize 'belongsToMany' 'dashboards' association
 - Sequelize 'belongsToMany' 'watchlists' association
